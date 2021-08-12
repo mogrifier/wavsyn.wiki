@@ -1,8 +1,14 @@
-talk about midi
+# MIDI
+If you get MIDI errors, verify your input and output ports with another app, like MIDI-OX.
 
-masos
+# Mirage OS
+The Wavsyn Editor will not work unless the Mirage Advanced Sampling Operating System (MASOS V2) is loaded in the Mirage.
 
-other test tools for connectivity
+# Disk Errors
+If you cannot save to a floppy and the Mirage display says 'pd', that means the disk is protected.
+
+# Values not reflecting what is on Mirage
+This can happen if you make changes on the Mirage while using Wavsyn. In this case, save your work on the Mirage, then reload a sound into Wavysn to get everything back in sync. For parameter changes covered by Wavsyn, just make changes using Wavsyn or it will get out of sync again.
 
 tools for hfe batch conversion
 
