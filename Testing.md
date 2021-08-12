@@ -1,8 +1,7 @@
 mostly manual testing for the Editor due to need to work with Mirage, floppies, etc.
 
 # General
-The UI should allow NOTHING until you press Configure MIDI and select a MIDI input and output.
-Parameters and Program cannot be changed until you select a sound to edit.
+The UI should allow NOTHING until you press Configure MIDI and select a MIDI input and output. Parameters and Program cannot be changed until you select a sound to edit. The UI is designed to try to prevent the user from making errors as much as possible. **If you make changes to parameters using the Mirage controls, Wavsyn WILL NOT know and get out of sync between what it thinks the values are and what they really are in the Mirage. This is fixed by simply loading a sound.** 
 
 # Parameters
 Load sound 1. Verify parameters load and graphs are drawn.
