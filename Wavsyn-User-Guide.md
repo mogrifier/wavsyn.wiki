@@ -1,45 +1,22 @@
 # Welcome!
 
-## Table of contents
-
-
-
-
-
 ## Intended use
 
-Features/accessories
+## Overview
+
 Description of the main product elements
-
-Installation instructions
-
-### Contact 
-Erich Izdepski can be reached at wavsyn@gmail.com
 
 This guide will serve as tips and help for using the Wavsyn tools for making Mirage disk images and the Mirage program editor.
 
 These instructions apply to Windows, Mac, and Linux versions, except where noted.
 
 
-
-
-
-
-
 Description of the user interface
-Safety warnings
 
-Description of how to use/operate the product
-Troubleshooting section and instructions on how to solve problems
-Maintenance information
-Repair information
-Information on disposal of the product and packaging
 Technical specifications
 
 Index
 Glossary
-License
-
 
 
 
