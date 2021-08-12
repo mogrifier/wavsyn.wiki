@@ -1,6 +1,4 @@
-add how to install for the 3 platforms. links to releases.
-
-
+Please pay attention to the requirements for running Wavsyn.
 
 ### System Requirements 
 The Wavsyn Editor ONLY works with the Ensoniq Mirage and it must be running MASOS V2. (_Contact me if you need a floppy disc of MASOS V2._) Development and most testing has been done using a Mirage DSK-8 (yellow logos) but I expect Wavsyn to work with the DSK-1 and the Mirage Rack. The editor also requires MIDI in and out for communicating with the Mirage.
@@ -8,6 +6,12 @@ The Wavsyn Editor ONLY works with the Ensoniq Mirage and it must be running MASO
 ### Supported Operating Systems
 Wavsyn uses the cross-platform (Windows, Mac, Linux) electron framework for application development. This also depend on Google Chrome, since the app runs in a desktop window that IS a browser. A modern 64-bit Operating system is likely to work fine. See the link below for more details.
 [Electron app requirements](https://www.electronjs.org/docs/tutorial/support#supported-versions)
+
+### Download Wavsyn
+this is for the alpha release. The link will take you to the windows setup file which will install Wavsyn (easiest). Or you can download the zip file, extract, it, and run Wavsyn by doubling clicking the wavsyn application file.
+
+[Alpha Release](https://github.com/mogrifier/wavsyn/releases/tag/v1.0.0-alpha)
+
 
 ### Software Updates
 simplest way is to come to this site and get a new version. Work is in progress for using a special feature of Electron to alert you when a new version is available.
