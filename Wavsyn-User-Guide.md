@@ -1,19 +1,11 @@
-# Welcome!
+# Welcome to Wavsyn!
 
 ## Intended use
+Wavsyn is a set of tools for the Ensoniq Mirage sampling synthesizer. While some of the audio processing tools may possibly be used to create audio files (b-bit, mono files) usable in another sampler, it is not intended for that.
 
 ## Overview
-
 Description of the main product elements
-
-This guide will serve as tips and help for using the Wavsyn tools for making Mirage disk images and the Mirage program editor.
 
 These instructions apply to Windows, Mac, and Linux versions, except where noted.
 
-
-Description of the user interface
-
-Technical specifications
-
-Index
-Glossary
+Use the links on the right to navigate the user guide.
