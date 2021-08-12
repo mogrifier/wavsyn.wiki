@@ -1,0 +1,1 @@
+Got questions? The developer, Erich Izdepski, can be reached at wavsyn@gmail.com
