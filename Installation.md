@@ -1,0 +1,1 @@
+add how to install for the 3 platforms. links to releases.
