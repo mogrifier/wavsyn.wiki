@@ -1,1 +1,1 @@
-Got questions? The developer, Erich Izdepski, can be reached at wavsyn@gmail.com
+Got questions or suggestions? The developer, Erich Izdepski, can be reached at wavsyn@gmail.com
