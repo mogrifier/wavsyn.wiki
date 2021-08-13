@@ -1,6 +1,6 @@
 ## Table of contents
 
-### [Home](https://github.com/mogrifier/wavsyn/wiki/Wavsyn-User-Guide)
+### [Home](https://github.com/mogrifier/wavsyn/wiki/)
 ### [Installation](https://github.com/mogrifier/wavsyn/wiki/Installation)
 ### [Usage](https://github.com/mogrifier/wavsyn/wiki/Usage)
 ### [Mirage Resources](https://github.com/mogrifier/wavsyn/wiki/Resources)
