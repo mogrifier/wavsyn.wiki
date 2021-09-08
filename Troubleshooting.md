@@ -1,6 +1,8 @@
 # MIDI
 If you get MIDI errors, verify your input and output ports with another app, like MIDI-OX.
 
+You can also run into problems if the MOD Wheel is not on zero ('off'). The Mirage sends the modulation value over MIDI non-stop and this floods Wavsyn with so much data it won't work right. If you see weird behavior or just no response, zero the MOD Wheel and try again.
+
 # Mirage OS
 The Wavsyn Editor will not work unless the Mirage Advanced Sampling Operating System (MASOS V2) is loaded in the Mirage.
 
