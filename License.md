@@ -1,1 +1,1 @@
-put in the license text or link
+[MIT License](https://opensource.org/licenses/MIT)
