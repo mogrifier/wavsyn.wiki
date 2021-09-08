@@ -5,9 +5,9 @@ I am glad you are interested in Wavsyn, the only modern cross-platform audio pro
 Wavsyn is a set of tools for the Ensoniq Mirage sampling synthesizer. While some of the audio processing tools may possibly be used to create audio files (b-bit, mono files) usable in another sampler, it is not intended for that.
 
 ## Overview
-Description of the main product elements
+Wavsyn is a collection of related applications. A Mirage Program Editor and a Mirage Audio File Processor are the current applications. The editor communicates over MIDI to the Mirage and lets you program it from the Wavsyn UI and performs disk functions like save and load. It makes Mirage programming much simpler. The audio file processor works with raw audio files and converts them to formats usable in the Mirage. It can create a Mirage disk image (writable to a floppy if you have a computer that can do that), or convert disk images to the HFE format for use with a floppy emulator (such as a Gotek). Directly writing audio to a disk image eliminates the need for sampling and provides the highest quality audio possible for the Mirage.
 
-These instructions apply to Windows, Mac, and Linux versions, except where noted.
+These instructions apply to Windows, Mac, and Linux versions, except where noted. As far as I know everything will work on all supported operating systems, except HFE file creation only works on Windows.
 
 Use the links on the right to navigate the user guide.
 
