@@ -12,7 +12,8 @@ If you cannot save to a floppy and the Mirage display says 'pd', that means the 
 # Values not reflecting what is on Mirage
 This can happen if you make changes on the Mirage while using Wavsyn. In this case, save your work on the Mirage, then reload a sound into Wavysn to get everything back in sync. For parameter changes covered by Wavsyn, just make changes using Wavsyn or it will get out of sync again.
 
-tools for hfe batch conversion
+# HFE batch conversion
+In order for hfe conversion to work, the HXCFloppy Emulator must be installed AND the hxcfe executable must be on your path environment variable (you need to add it yourself). To test if this is set up correctly, open a command window and type 'hxcfe'. If on the path, this will cause usage instructions to be displayed. The hxcfe.exe file is in the folder where the software is installed (like \HxCFloppyEmulator_soft\HxCFloppyEmulator_Software\Windows).
 
 # Logs
 Running a process creates logs. These show up in the UI, but are also logged automatically using the electron-log node module. It logs to:
