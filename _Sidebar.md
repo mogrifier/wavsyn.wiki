@@ -5,5 +5,6 @@
 ### [Usage](https://github.com/mogrifier/wavsyn/wiki/Usage)
 ### [Mirage Resources](https://github.com/mogrifier/wavsyn/wiki/Resources)
 ### [Troubleshooting](https://github.com/mogrifier/wavsyn/wiki/Troubleshooting)
+### [Hardware Information](https://github.com/mogrifier/wavsyn/wiki/Hardware)
 ### [License](https://github.com/mogrifier/wavsyn/wiki/License)
 ### [Testing](https://github.com/mogrifier/wavsyn/wiki/Testing)
