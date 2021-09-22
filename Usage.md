@@ -6,6 +6,9 @@ Usage is simple. Turn on the Mirage (ensure MIDI in and out are hooked up), inse
 
 To edit, just click the up or down arrows for a parameter. You will see the value change in Wavsyn and on the Mirage. Play your new sound and then save the ones you like. That's it!
 
+# Special Instructions for Floppy Emulators
+Wavsyn requires MASOS V2, so the autoboot file for your emulator must boot the Mirage using that operating system. Once booted, you must select the Mirage HFE file that you want to edit (this is like switching a floppy disk) so that Wavsyn can read the data and edit the sounds/programs.
+
 # Audio Processor
 
 The audio processor is very powerful. It is designed as a batch script runner. You just choose an input directory with audio files, a process to run, and an output directory where the new files will be written. Logs of the process are written to screen.
