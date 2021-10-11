@@ -8,3 +8,4 @@
 ### [Hardware Information](https://github.com/mogrifier/wavsyn/wiki/Hardware-Information)
 ### [License](https://github.com/mogrifier/wavsyn/wiki/License)
 ### [Testing](https://github.com/mogrifier/wavsyn/wiki/Testing)
+### [Development](https://github.com/mogrifier/wavsyn/wiki/Development)
