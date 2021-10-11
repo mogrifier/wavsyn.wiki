@@ -10,7 +10,7 @@ Wavsyn uses the cross-platform (Windows, Mac, Linux) electron framework for appl
 ### Download Wavsyn
 This is for the alpha release. The link will take you to the windows setup.exe file which will install Wavsyn. Or you can download the zip file, extract all files, and run Wavsyn by doubling clicking the wavsyn application file.
 
-[Click to get version for testing](https://github.com/mogrifier/wavsyn/releases/tag/v1.0.2-alpha)
+[Click to get new BETA release](https://github.com/mogrifier/wavsyn/releases/tag/v1.0.10)
 
 ### Software Updates
 Simplest way is to come to this site and get a new version. Work is in progress for using a special feature of Electron to alert you when a new version is available.
