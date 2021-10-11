@@ -26,5 +26,7 @@ Making for the following targets: squirrel, zip
 ✔ Uploading Artifacts 4/2 to v1.0.10
 PS C:\Users\eizde\software_projects\wavsyn> 
 
+Now go to the [releases](https://github.com/mogrifier/wavsyn/releases) page and you should see the new one at the top of the list. Add any release notes you want and publish the release. Note that to get a build for Mac, you have to rebuild on the Mac and add the DMG file to the release.
+
 
 
