@@ -18,3 +18,4 @@ Mac 10.14.6
 
 ## Problem Gear
 eMagic AMT-8 MIDI interface - some communication problems leading to crashes of Wavsyn
+Cirklon - won't work properly, cause unknown
