@@ -5,6 +5,11 @@ just type as before.
 
 1. npm run start  - this still works!
 
+Install a new nodejs module
+1. go to https://www.npmjs.com/
+2. find desired module
+3. run the install instructions (like 'npm install factorial')
+4. if you get vulnerability warnings, you can try to fix with 'npm audit fix'
 
 How to publish a new version and make a release
 
