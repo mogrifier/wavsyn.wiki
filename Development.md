@@ -1,5 +1,11 @@
 # Because I forget things
 
+Running your code changes. Sometime in 2021 or 2022 VSCode devs "helped out" by deprecating npm in favor of npm-scripts. I went through the various installs and uninstalls, including reinstalling node to fix all this. To run scripts now, click them in the sidebar when viewing the project explorer OR
+just type as before.
+
+1. npm run start  - this still works!
+
+
 How to publish a new version and make a release
 
 1. update the version number in package.json
