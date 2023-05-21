@@ -15,7 +15,7 @@ How to publish a new version and make a release
 
 1. update the version number in package.json
 2. run "npm run publish"
-3. you will need a GITHUB_TOKEN set for this
+3. you will need a GITHUB_TOKEN set for this (this is an environment variable; set GITHUB_TOKEN = "value foes here")
 4. wait 5 minutes or so and verify command out looks good. Will look like:
 
 PS C:\Users\eizde\software_projects\wavsyn> npm run publish
