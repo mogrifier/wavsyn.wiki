@@ -1,4 +1,6 @@
 # MIDI
+Hot off the presses! Don't run MIDI-OX when using Wavysn. So far I can't get the data to flow in both directions when doing that, and two-way flow is needed for SYSEX to work.
+
 If you get MIDI errors, verify your input and output ports with another app, like MIDI-OX.
 
 You can also run into problems if the MOD Wheel is not on zero ('off'). The Mirage sends the modulation value over MIDI non-stop and this floods Wavsyn with so much data it won't work right. If you see weird behavior or just no response, zero the MOD Wheel and try again.
